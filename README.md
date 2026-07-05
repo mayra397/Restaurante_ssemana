@@ -21,7 +21,6 @@ Restaurante_ssemana/
 │   └── bebida.py         # Clase para líquidos (Mililitros)
 │
 ├── servicios/            # Contiene la lógica del negocio
-│   ├── __init__.py
 │   └── restaurante.py    # Gestiona la lista y muestra el menú
 │
 └── main.py               # Archivo principal que arranca el programa
